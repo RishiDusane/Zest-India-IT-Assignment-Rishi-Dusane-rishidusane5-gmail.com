@@ -1,0 +1,22 @@
+# .NET Core
+bin/
+obj/
+
+# Node
+node_modules/
+dist/
+build/
+.env
+
+# IDE
+.vs/
+.vscode/
+*.user
+*.suo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Other
+*.zip
